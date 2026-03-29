@@ -1,0 +1,825 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\services\\interfaces\\icubicsolverservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\services\\interfaces\\icubicsolverservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\controllers\\cubicsolvercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\controllers\\cubicsolvercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\dtos\\cubicsolverdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\dtos\\cubicsolverdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\services\\implementations\\cubicsolverservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\services\\implementations\\cubicsolverservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\services\\implementations\\gameservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\services\\implementations\\gameservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\controllers\\gamescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\controllers\\gamescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\repositories\\implementations\\friendshiprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\repositories\\implementations\\friendshiprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\repositories\\implementations\\gamerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\repositories\\implementations\\gamerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\repositories\\interfaces\\ifriendshiprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\repositories\\interfaces\\ifriendshiprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\services\\implementations\\friendshipservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\services\\implementations\\friendshipservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\dtos\\gamedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\dtos\\gamedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\services\\interfaces\\igameservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\services\\interfaces\\igameservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\services\\implementations\\puzzleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\services\\implementations\\puzzleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\services\\implementations\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\services\\implementations\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\services\\interfaces\\ifriendshipservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\services\\interfaces\\ifriendshipservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\services\\interfaces\\imessageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\services\\interfaces\\imessageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\services\\interfaces\\ipuzzleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\services\\interfaces\\ipuzzleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\services\\interfaces\\icaroservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\services\\interfaces\\icaroservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\services\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\services\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\repositories\\implementations\\messagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\repositories\\implementations\\messagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\repositories\\implementations\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\repositories\\implementations\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\repositories\\interfaces\\imessagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\repositories\\interfaces\\imessagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\repositories\\interfaces\\igamerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\repositories\\interfaces\\igamerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\repositories\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\repositories\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\dtos\\tetrisgamedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\dtos\\tetrisgamedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\dtos\\puzzlegamedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\dtos\\puzzlegamedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\dtos\\carogamedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\dtos\\carogamedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\models\\gameappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\models\\gameappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\models\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\models\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\models\\friendship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\models\\friendship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\models\\puzzlegamescore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\models\\puzzlegamescore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\models\\gamescore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\models\\gamescore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\models\\cubicsolver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\models\\cubicsolver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\services\\implementations\\caroservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\services\\implementations\\caroservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\gameapp.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\gameapp.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\dtos\\friendshipdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\dtos\\friendshipdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\dtos\\messagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\dtos\\messagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\migrations\\20251022141419_dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\migrations\\20251022141419_dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\games\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\games\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\services\\implementations\\messageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\services\\implementations\\messageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\migrations\\20251022154143_dbcontext2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\migrations\\20251022154143_dbcontext2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|e:\\flutterapps\\gamedock\\gameapp\\gameapp\\gameapp\\migrations\\20251029211841_updateallgames.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB7B07C4-D9B9-4A70-B5FB-F590C6DD235E}|GameApp\\GameApp.csproj|solutionrelative:gameapp\\migrations\\20251029211841_updateallgames.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "User.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Models\\User.cs",
+              "RelativeDocumentMoniker": "GameApp\\Models\\User.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Models\\User.cs",
+              "RelativeToolTip": "GameApp\\Models\\User.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAA8wCEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T12:49:33.969Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CubicSolverController.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Controllers\\CubicSolverController.cs",
+              "RelativeDocumentMoniker": "GameApp\\Controllers\\CubicSolverController.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Controllers\\CubicSolverController.cs",
+              "RelativeToolTip": "GameApp\\Controllers\\CubicSolverController.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAIwEsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T11:07:31.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CubicSolverDto.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\DTOs\\CubicSolverDto.cs",
+              "RelativeDocumentMoniker": "GameApp\\DTOs\\CubicSolverDto.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\DTOs\\CubicSolverDto.cs",
+              "RelativeToolTip": "GameApp\\DTOs\\CubicSolverDto.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAkwCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T10:56:44.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GameService.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Services\\Implementations\\GameService.cs",
+              "RelativeDocumentMoniker": "GameApp\\Services\\Implementations\\GameService.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Services\\Implementations\\GameService.cs",
+              "RelativeToolTip": "GameApp\\Services\\Implementations\\GameService.cs",
+              "ViewState": "AgIAALEAAAAAAAAAAAA1wL4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T13:04:00.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GameRepository.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Repositories\\Implementations\\GameRepository.cs",
+              "RelativeDocumentMoniker": "GameApp\\Repositories\\Implementations\\GameRepository.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Repositories\\Implementations\\GameRepository.cs",
+              "RelativeToolTip": "GameApp\\Repositories\\Implementations\\GameRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T12:57:34.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ICubicSolverService.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Services\\Interfaces\\ICubicSolverService.cs",
+              "RelativeDocumentMoniker": "GameApp\\Services\\Interfaces\\ICubicSolverService.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Services\\Interfaces\\ICubicSolverService.cs",
+              "RelativeToolTip": "GameApp\\Services\\Interfaces\\ICubicSolverService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T11:01:57.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CubicSolverService.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Services\\Implementations\\CubicSolverService.cs",
+              "RelativeDocumentMoniker": "GameApp\\Services\\Implementations\\CubicSolverService.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Services\\Implementations\\CubicSolverService.cs",
+              "RelativeToolTip": "GameApp\\Services\\Implementations\\CubicSolverService.cs",
+              "ViewState": "AgIAAL0AAAAAAAAAAAAUwNcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T11:05:55.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GamesController.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Controllers\\GamesController.cs",
+              "RelativeDocumentMoniker": "GameApp\\Controllers\\GamesController.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Controllers\\GamesController.cs",
+              "RelativeToolTip": "GameApp\\Controllers\\GamesController.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAADwv0sAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T13:05:29.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FriendshipRepository.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Repositories\\Implementations\\FriendshipRepository.cs",
+              "RelativeDocumentMoniker": "GameApp\\Repositories\\Implementations\\FriendshipRepository.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Repositories\\Implementations\\FriendshipRepository.cs",
+              "RelativeToolTip": "GameApp\\Repositories\\Implementations\\FriendshipRepository.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAswE0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T12:59:35.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "20251029211841_UpdateAllGames.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Migrations\\20251029211841_UpdateAllGames.cs",
+              "RelativeDocumentMoniker": "GameApp\\Migrations\\20251029211841_UpdateAllGames.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Migrations\\20251029211841_UpdateAllGames.cs",
+              "RelativeToolTip": "GameApp\\Migrations\\20251029211841_UpdateAllGames.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T21:18:42.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IFriendshipRepository.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Repositories\\Interfaces\\IFriendshipRepository.cs",
+              "RelativeDocumentMoniker": "GameApp\\Repositories\\Interfaces\\IFriendshipRepository.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Repositories\\Interfaces\\IFriendshipRepository.cs",
+              "RelativeToolTip": "GameApp\\Repositories\\Interfaces\\IFriendshipRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T12:59:13.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Program.cs",
+              "RelativeDocumentMoniker": "GameApp\\Program.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Program.cs",
+              "RelativeToolTip": "GameApp\\Program.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAUwGAAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T13:13:33.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FriendshipService.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Services\\Implementations\\FriendshipService.cs",
+              "RelativeDocumentMoniker": "GameApp\\Services\\Implementations\\FriendshipService.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Services\\Implementations\\FriendshipService.cs",
+              "RelativeToolTip": "GameApp\\Services\\Implementations\\FriendshipService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAmwBkAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T13:54:03.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GameDto.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\DTOs\\GameDto.cs",
+              "RelativeDocumentMoniker": "GameApp\\DTOs\\GameDto.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\DTOs\\GameDto.cs",
+              "RelativeToolTip": "GameApp\\DTOs\\GameDto.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAuwC4AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T12:52:44.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IGameService.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Services\\Interfaces\\IGameService.cs",
+              "RelativeDocumentMoniker": "GameApp\\Services\\Interfaces\\IGameService.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Services\\Interfaces\\IGameService.cs",
+              "RelativeToolTip": "GameApp\\Services\\Interfaces\\IGameService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T13:03:38.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "GameApp\\Controllers\\AuthController.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "GameApp\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAcwCgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T13:04:58.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PuzzleService.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Services\\Implementations\\PuzzleService.cs",
+              "RelativeDocumentMoniker": "GameApp\\Services\\Implementations\\PuzzleService.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Services\\Implementations\\PuzzleService.cs",
+              "RelativeToolTip": "GameApp\\Services\\Implementations\\PuzzleService.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAUwEEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T16:18:01.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Services\\Implementations\\AuthService.cs",
+              "RelativeDocumentMoniker": "GameApp\\Services\\Implementations\\AuthService.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Services\\Implementations\\AuthService.cs",
+              "RelativeToolTip": "GameApp\\Services\\Implementations\\AuthService.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAUwFcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T13:02:20.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IFriendshipService.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Services\\Interfaces\\IFriendshipService.cs",
+              "RelativeDocumentMoniker": "GameApp\\Services\\Interfaces\\IFriendshipService.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Services\\Interfaces\\IFriendshipService.cs",
+              "RelativeToolTip": "GameApp\\Services\\Interfaces\\IFriendshipService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T13:53:42.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IMessageService.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Services\\Interfaces\\IMessageService.cs",
+              "RelativeDocumentMoniker": "GameApp\\Services\\Interfaces\\IMessageService.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Services\\Interfaces\\IMessageService.cs",
+              "RelativeToolTip": "GameApp\\Services\\Interfaces\\IMessageService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T13:54:21.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IPuzzleService.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Services\\Interfaces\\IPuzzleService.cs",
+              "RelativeDocumentMoniker": "GameApp\\Services\\Interfaces\\IPuzzleService.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Services\\Interfaces\\IPuzzleService.cs",
+              "RelativeToolTip": "GameApp\\Services\\Interfaces\\IPuzzleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T16:17:38.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ICaroService.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Services\\Interfaces\\ICaroService.cs",
+              "RelativeDocumentMoniker": "GameApp\\Services\\Interfaces\\ICaroService.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Services\\Interfaces\\ICaroService.cs",
+              "RelativeToolTip": "GameApp\\Services\\Interfaces\\ICaroService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T14:06:06.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Services\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "GameApp\\Services\\Interfaces\\IAuthService.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Services\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "GameApp\\Services\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T13:01:58.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MessageRepository.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Repositories\\Implementations\\MessageRepository.cs",
+              "RelativeDocumentMoniker": "GameApp\\Repositories\\Implementations\\MessageRepository.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Repositories\\Implementations\\MessageRepository.cs",
+              "RelativeToolTip": "GameApp\\Repositories\\Implementations\\MessageRepository.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAiwEEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T13:00:55.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Repositories\\Implementations\\UserRepository.cs",
+              "RelativeDocumentMoniker": "GameApp\\Repositories\\Implementations\\UserRepository.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Repositories\\Implementations\\UserRepository.cs",
+              "RelativeToolTip": "GameApp\\Repositories\\Implementations\\UserRepository.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAwwAgAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T12:54:30.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IMessageRepository.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Repositories\\Interfaces\\IMessageRepository.cs",
+              "RelativeDocumentMoniker": "GameApp\\Repositories\\Interfaces\\IMessageRepository.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Repositories\\Interfaces\\IMessageRepository.cs",
+              "RelativeToolTip": "GameApp\\Repositories\\Interfaces\\IMessageRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T13:00:36.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IGameRepository.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Repositories\\Interfaces\\IGameRepository.cs",
+              "RelativeDocumentMoniker": "GameApp\\Repositories\\Interfaces\\IGameRepository.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Repositories\\Interfaces\\IGameRepository.cs",
+              "RelativeToolTip": "GameApp\\Repositories\\Interfaces\\IGameRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAQwAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T12:57:13.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Repositories\\Interfaces\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "GameApp\\Repositories\\Interfaces\\IUserRepository.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Repositories\\Interfaces\\IUserRepository.cs",
+              "RelativeToolTip": "GameApp\\Repositories\\Interfaces\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T12:54:09.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "TetrisGameDto.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\DTOs\\TetrisGameDto.cs",
+              "RelativeDocumentMoniker": "GameApp\\DTOs\\TetrisGameDto.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\DTOs\\TetrisGameDto.cs",
+              "RelativeToolTip": "GameApp\\DTOs\\TetrisGameDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T17:08:31.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "PuzzleGameDto.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\DTOs\\PuzzleGameDto.cs",
+              "RelativeDocumentMoniker": "GameApp\\DTOs\\PuzzleGameDto.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\DTOs\\PuzzleGameDto.cs",
+              "RelativeToolTip": "GameApp\\DTOs\\PuzzleGameDto.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAqwCoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T16:15:53.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CaroGameDto.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\DTOs\\CaroGameDto.cs",
+              "RelativeDocumentMoniker": "GameApp\\DTOs\\CaroGameDto.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\DTOs\\CaroGameDto.cs",
+              "RelativeToolTip": "GameApp\\DTOs\\CaroGameDto.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwCQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T15:51:45.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\DTOs\\UserDto.cs",
+              "RelativeDocumentMoniker": "GameApp\\DTOs\\UserDto.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\DTOs\\UserDto.cs",
+              "RelativeToolTip": "GameApp\\DTOs\\UserDto.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAA5wCEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T12:52:23.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "GameAppDbContext.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Models\\GameAppDbContext.cs",
+              "RelativeDocumentMoniker": "GameApp\\Models\\GameAppDbContext.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Models\\GameAppDbContext.cs",
+              "RelativeToolTip": "GameApp\\Models\\GameAppDbContext.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAUwEUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T12:56:20.804Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Message.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Models\\Message.cs",
+              "RelativeDocumentMoniker": "GameApp\\Models\\Message.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Models\\Message.cs",
+              "RelativeToolTip": "GameApp\\Models\\Message.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T12:51:25.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Friendship.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Models\\Friendship.cs",
+              "RelativeDocumentMoniker": "GameApp\\Models\\Friendship.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Models\\Friendship.cs",
+              "RelativeToolTip": "GameApp\\Models\\Friendship.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T12:51:02.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "PuzzleGameScore.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Models\\PuzzleGameScore.cs",
+              "RelativeDocumentMoniker": "GameApp\\Models\\PuzzleGameScore.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Models\\PuzzleGameScore.cs",
+              "RelativeToolTip": "GameApp\\Models\\PuzzleGameScore.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAmwCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T16:16:43.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "GameScore.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Models\\GameScore.cs",
+              "RelativeDocumentMoniker": "GameApp\\Models\\GameScore.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Models\\GameScore.cs",
+              "RelativeToolTip": "GameApp\\Models\\GameScore.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAzwBMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T12:50:11.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "CubicSolver.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Models\\CubicSolver.cs",
+              "RelativeDocumentMoniker": "GameApp\\Models\\CubicSolver.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Models\\CubicSolver.cs",
+              "RelativeToolTip": "GameApp\\Models\\CubicSolver.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwCkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T10:56:00.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "GameApp",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\GameApp.csproj",
+              "RelativeDocumentMoniker": "GameApp\\GameApp.csproj",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\GameApp.csproj",
+              "RelativeToolTip": "GameApp\\GameApp.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-26T08:05:28.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "GameApp\\appsettings.Development.json",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\appsettings.Development.json",
+              "RelativeToolTip": "GameApp\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-26T07:37:24.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\appsettings.json",
+              "RelativeDocumentMoniker": "GameApp\\appsettings.json",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\appsettings.json",
+              "RelativeToolTip": "GameApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-22T13:09:51.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "CaroService.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Services\\Implementations\\CaroService.cs",
+              "RelativeDocumentMoniker": "GameApp\\Services\\Implementations\\CaroService.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Services\\Implementations\\CaroService.cs",
+              "RelativeToolTip": "GameApp\\Services\\Implementations\\CaroService.cs",
+              "ViewState": "AgIAAGwBAAAAAAAAAAAQwHsBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T15:33:27.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "GameApp\\Properties\\launchSettings.json",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Properties\\launchSettings.json",
+              "RelativeToolTip": "GameApp\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-22T14:44:19.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "FriendshipDto.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\DTOs\\FriendshipDto.cs",
+              "RelativeDocumentMoniker": "GameApp\\DTOs\\FriendshipDto.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\DTOs\\FriendshipDto.cs",
+              "RelativeToolTip": "GameApp\\DTOs\\FriendshipDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T12:53:02.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "MessageDto.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\DTOs\\MessageDto.cs",
+              "RelativeDocumentMoniker": "GameApp\\DTOs\\MessageDto.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\DTOs\\MessageDto.cs",
+              "RelativeToolTip": "GameApp\\DTOs\\MessageDto.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAA2wBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T12:53:20.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "20251022154143_DbContext2.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Migrations\\20251022154143_DbContext2.cs",
+              "RelativeDocumentMoniker": "GameApp\\Migrations\\20251022154143_DbContext2.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Migrations\\20251022154143_DbContext2.cs",
+              "RelativeToolTip": "GameApp\\Migrations\\20251022154143_DbContext2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T15:41:44.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "20251022141419_DbContext.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Migrations\\20251022141419_DbContext.cs",
+              "RelativeDocumentMoniker": "GameApp\\Migrations\\20251022141419_DbContext.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Migrations\\20251022141419_DbContext.cs",
+              "RelativeToolTip": "GameApp\\Migrations\\20251022141419_DbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T14:14:20.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ChatHub.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Games\\ChatHub.cs",
+              "RelativeDocumentMoniker": "GameApp\\Games\\ChatHub.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Games\\ChatHub.cs",
+              "RelativeToolTip": "GameApp\\Games\\ChatHub.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAIwAoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T13:08:59.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "MessageService.cs",
+              "DocumentMoniker": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Services\\Implementations\\MessageService.cs",
+              "RelativeDocumentMoniker": "GameApp\\Services\\Implementations\\MessageService.cs",
+              "ToolTip": "E:\\flutterapps\\GameDOCK\\GameApp\\GameApp\\GameApp\\Services\\Implementations\\MessageService.cs",
+              "RelativeToolTip": "GameApp\\Services\\Implementations\\MessageService.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAQwHIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T13:54:35.258Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
